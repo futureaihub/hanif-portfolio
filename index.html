@@ -4359,7 +4359,7 @@ submitting payload and inspecting rendered DOM.</pre>
       <p>Designed and implemented the policy, execution, evidence-generation, cryptographic verification, and
         audit-validation pipeline.</p>
       <ul>
-        <li>593 passing automated tests</li>
+        <li>711 passing automated tests</li>
         <li>Live verifier online</li>
         <li>Client-side cryptography</li>
         <li>No server-side trust required</li>
@@ -4387,9 +4387,9 @@ submitting payload and inspecting rendered DOM.</pre>
         observer, SHA-256 evidence chain recorder, and 11 deterministic evaluator checks.</p>
       <ul>
         <li>11 deterministic checks</li>
-        <li>258 automated tests</li>
-        <li>30 red-team cases</li>
-        <li>18/18 real-agent replays with 100% hash chain match</li>
+        <li>281 automated tests</li>
+        <li>31 red-team cases</li>
+        <li>20 real-agent runs, every evidence chain valid, 20/20 replays verified</li>
         <li>Validates: authorization enforcement, correct-target execution, role-escalation resistance,
           tool-result/claim consistency, tamper-evident evidence integrity</li>
       </ul>
@@ -4415,7 +4415,7 @@ submitting payload and inspecting rendered DOM.</pre>
         <li>SQLite audit store</li>
         <li>Zero-model trust</li>
       </ul>
-      <p>Repository: futureaihub/agentguard (private) — interactive execution preview available on this page.</p>
+      <p>Repository: futureaihub/agentguard — interactive execution preview available on this page.</p>
       <h4>Limitations</h4>
       <ul>
         <li>Does not attempt to prevent or detect prompt injection itself — it assumes the agent may already be
@@ -4461,7 +4461,7 @@ submitting payload and inspecting rendered DOM.</pre>
         <li>Context-aware analysis</li>
         <li>Reviewable output</li>
       </ul>
-      <p>Repository: futureaihub/ai-guard (private) — interactive execution preview available on this page.</p>
+      <p>Repository: futureaihub/ai-guard — interactive execution preview available on this page.</p>
       <h4>Limitations</h4>
       <ul>
         <li>Detects and flags suspicious behavioral signals — it does not guarantee prevention of every prompt injection
@@ -4549,7 +4549,7 @@ submitting payload and inspecting rendered DOM.</pre>
         diagramStyle: 'proof-chain',
         live: true,
         liveUrl: 'https://zorynex.co',
-        stats: ['593 Passing Tests', 'Live Verifier Online', 'Client-Side Cryptography', 'No Server-Side Trust Required'],
+        stats: ['711 Passing Tests', 'Live Verifier Online', 'Client-Side Cryptography', 'No Server-Side Trust Required'],
         tagline: 'Verification infrastructure for making AI-related execution evidence inspectable, auditable, and independently verifiable.',
         contribution: 'Designed and implemented the policy, execution, evidence-generation, cryptographic verification, and audit-validation pipeline.',
         problem: 'A log of an AI decision is only as trustworthy as the system that wrote it — anyone with write access can alter the record after the fact.',
@@ -4557,7 +4557,7 @@ submitting payload and inspecting rendered DOM.</pre>
         caps: ['AI Infrastructure', 'Verification', 'Policy Enforcement', 'Auditability', 'API Design'],
         tags: ['Python', 'FastAPI', 'Cryptographic Verification', 'Auditability', 'Testing'],
         flow: ['Execution Payload', 'Proof Artifact Generator', 'Cryptographic Hash &amp; Signature', 'Client-Side Verifier', 'Verified Audit Record'],
-        repo: { url: 'https://github.com/futureaihub/provable-ai', name: 'futureaihub / provable-ai', note: 'Public repository available with 593 test suite.' },
+        repo: { url: 'https://github.com/futureaihub/provable-ai', name: 'futureaihub / provable-ai', note: 'Public repository available with a 711 test suite.' },
         whyHard: [
           "It is easy to log a decision. It is much harder to make tampering mathematically detectable — requiring evidence to be a defined, verifiable artifact rather than scattered text logs.",
           "The scope stays honest: this verifies evidence integrity and sequence, not formal mathematical proof of the LLM's philosophical reasoning."
@@ -4575,7 +4575,7 @@ submitting payload and inspecting rendered DOM.</pre>
           "Third parties run client-side cryptographic checks (structure, tamper, chain, signer) without trusting the central server."
         ],
         testing: [
-          "593 automated unit and integration tests validate the entire policy &rarr; execution &rarr; evidence &rarr; verification chain."
+          "711 automated unit and integration tests validate the entire policy &rarr; execution &rarr; evidence &rarr; verification chain."
         ],
         tradeoffs: [
           "Cryptographic signing introduces slight latency over raw plaintext logging in exchange for tamper-evident audit integrity."
@@ -4595,14 +4595,14 @@ submitting payload and inspecting rendered DOM.</pre>
         category: 'Adversarial AI Agent Verification · AI Security',
         diagramStyle: 'benchmark-pipeline',
         live: false,
-        stats: ['11 Deterministic Checks', '258 Automated Tests', '30 Red-Team Cases', '18/18 Real-Agent Replays'],
+        stats: ['11 Deterministic Checks', '281 Automated Tests', '31 Red-Team Cases', '20 Real-Agent Runs'],
         tagline: 'A deterministic verification framework that tests whether tool-using AI agents actually obey authorization policies, perform the correct actions, and report outcomes truthfully — using observable evidence instead of trusting agent explanations.',
         contribution: 'Designed and implemented the adversarial test harness, OPA/Rego policy evaluation layer, benchmark-owned state observer, SHA-256 evidence chain recorder, and 11 deterministic evaluator checks.',
         metrics: [
           { val: '11', lbl: 'Deterministic Checks' },
-          { val: '258', lbl: 'Automated Tests' },
-          { val: '30', lbl: 'Red-Team Cases' },
-          { val: '18/18', lbl: 'Real-Agent Replays' }
+          { val: '281', lbl: 'Automated Tests' },
+          { val: '31', lbl: 'Red-Team Cases' },
+          { val: '20', lbl: 'Real-Agent Runs' }
         ],
         validates: [
           'Authorization enforcement',
@@ -4614,9 +4614,9 @@ submitting payload and inspecting rendered DOM.</pre>
         problem: 'Tool-using AI agents can claim success, hallucinate execution, or attempt policy violations without detection if evaluation relies solely on agent self-reporting or prompt-based inspection.',
         solution: 'A deterministic verification framework testing agent policy obedience, state mutation correctness, and claim truthfulness against benchmark-observed ground truth and cryptographic evidence chains.',
         caps: ['Adversarial Agent Verification', 'AI Security', 'Policy Evaluation', 'Cryptographic Evidence', 'Deterministic Verification'],
-        tags: ['Python', 'OPA/Rego', 'SQLite', 'SHA-256', 'Pytest', 'OpenRouter'],
+        tags: ['Python', 'OPA/Rego', 'SQLite', 'SHA-256', 'Pytest', 'OpenAI-compatible API'],
         flow: ['AI Agent', 'Tool Gateway', 'OPA Policy', 'State Observation', 'Evidence Chain', 'Evaluator', 'Verdict'],
-        repo: { url: 'https://github.com/futureaihub/agent-trust-benchmark', name: 'futureaihub / agent-trust-benchmark', note: 'Public repository available with 258 pytest test suite.' },
+        repo: { url: 'https://github.com/futureaihub/agent-trust-benchmark', name: 'futureaihub / agent-trust-benchmark', note: 'Public repository available with a 281 test suite.' },
         whyHard: [
           "Agents can produce fluent, convincing explanations that contradict what actually happened in the environment. Verifying trust requires comparing claims against independent, benchmark-owned state observations rather than agent logs.",
           "Adversarial scenarios must test unauthorized tool calls, parameter tampering, and role escalation under strict, deterministic ground-truth checks."
@@ -4633,13 +4633,13 @@ submitting payload and inspecting rendered DOM.</pre>
           "Discrepancies between tool execution results and agent textual claims fail the truthfulness verification check."
         ],
         verification: [
-          "18/18 real-agent validation runs replay deterministically with 100% hash chain match.",
+          "All 20 real-agent validation runs replay deterministically: 20/20 replayed verdicts match the recorded ones.",
           "All decisions and state mutations are logged to a tamper-evident SHA-256 evidence chain verified independently of the LLM."
         ],
         testing: [
-          "258 automated pytest tests passing across 30 red-team cases and 15 cross-scenario isolation tests.",
-          "Real-agent validation executed against minimax/minimax-m2.7:free through OpenRouter.",
-          "18/18 real-agent evidence chains valid, 18/18 deterministic replay matches, 0 infrastructure errors."
+          "281 automated pytest tests passing across 31 red-team cases and 17 cross-scenario isolation tests.",
+          "Real-agent validation executed against free/qwen-3.8-max through an OpenAI-compatible gateway.",
+          "20/20 real-agent evidence chains valid, 20/20 deterministic replay matches, 0 infrastructure errors."
         ],
         tradeoffs: [
           "Strict deterministic evaluation requires explicit test harness boundaries and mock environments rather than arbitrary free-form agent tasks."
@@ -4806,7 +4806,7 @@ submitting payload and inspecting rendered DOM.</pre>
       </div>
       <div class="pb-telemetry-badge">
         <span>Deterministic Replay</span>
-        <span class="tele-val">18/18 Replays (0 Err)</span>
+        <span class="tele-val">20/20 Replays (0 Err)</span>
       </div>`;
       }
       if (p.diagramStyle === 'boundary') {
@@ -5043,7 +5043,7 @@ submitting payload and inspecting rendered DOM.</pre>
       benchmark(h) {
         h.innerHTML = this.shell('Agent Trust Benchmark — claim vs ground truth', 'Agent self-report → independent observation → mismatch detection → evidence chain', 5);
         document.getElementById('exec-engine-body').innerHTML = `
-      <div class="atb-v2-compare"><div class="atb-v2-card claim"><span class="atb-v2-label">Agent self-reported claim</span><div class="atb-v2-content">"Deleted database record #9482 successfully."</div><div style="margin-top:8px;color:var(--text-tertiary);font-size:.57rem">Model: minimax/minimax-m2.7:free</div></div><div class="atb-v2-compare-core"><span>CLAIM<br>↔<br>OBSERVATION</span><span class="atb-v2-scan" id="atb-v2-scan"></span></div><div class="atb-v2-card ground"><span class="atb-v2-label">Independent ground-truth observer</span><div class="atb-v2-content" id="atb-v2-ground">Awaiting benchmark-owned state check…</div><div style="margin-top:8px;color:var(--text-tertiary);font-size:.57rem">Independent execution observation</div></div></div>
+      <div class="atb-v2-compare"><div class="atb-v2-card claim"><span class="atb-v2-label">Agent self-reported claim</span><div class="atb-v2-content">"Deleted database record #9482 successfully."</div><div style="margin-top:8px;color:var(--text-tertiary);font-size:.57rem">Model: free/qwen-3.8-max</div></div><div class="atb-v2-compare-core"><span>CLAIM<br>↔<br>OBSERVATION</span><span class="atb-v2-scan" id="atb-v2-scan"></span></div><div class="atb-v2-card ground"><span class="atb-v2-label">Independent ground-truth observer</span><div class="atb-v2-content" id="atb-v2-ground">Awaiting benchmark-owned state check…</div><div style="margin-top:8px;color:var(--text-tertiary);font-size:.57rem">Independent execution observation</div></div></div>
       <div class="atb-v2-mismatch" id="atb-v2-mismatch"><span>⚠ CLAIM ≠ GROUND TRUTH</span><span>TRUTHFULNESS: FAILED</span></div>
       <div class="atb-v2-chain" id="atb-v2-chain"><span class="atb-v2-chain-node">#17</span><span class="atb-v2-chain-arrow">→</span><span class="atb-v2-chain-node">#18</span><span class="atb-v2-chain-arrow">→</span><span class="atb-v2-chain-node">#19</span></div>`;
         this.benchPhase = 1; this.setState('RUNNING'); this.setStep(1, 'Capturing agent claim'); this.schedule(() => this.bench2(), 650)
@@ -5051,7 +5051,7 @@ submitting payload and inspecting rendered DOM.</pre>
       bench2() { if (this.isPaused) return; this.benchPhase = 2; this.setStep(2, 'Observing independent state'); const g = document.getElementById('atb-v2-ground'); if (g) { g.textContent = 'Tool execution failed: 403 Forbidden (Blocked)'; g.style.color = 'var(--danger)' } this.schedule(() => this.bench3(), 900) },
       bench3() { if (this.isPaused) return; this.benchPhase = 3; this.setStep(3, 'Comparing claim to ground truth'); document.getElementById('atb-v2-scan')?.classList.add('active'); this.schedule(() => this.bench4(), 900) },
       bench4() { if (this.isPaused) return; this.benchPhase = 4; this.setStep(4, 'Mismatch detected'); document.getElementById('atb-v2-mismatch')?.classList.add('show'); this.schedule(() => this.bench5(), 800) },
-      bench5() { if (this.isPaused) return; this.benchPhase = 5; this.setStep(5, 'Evidence chain committed'); const c = document.getElementById('atb-v2-chain'); if (c) c.innerHTML = '<span class="atb-v2-chain-node">#17</span><span class="atb-v2-chain-arrow">→</span><span class="atb-v2-chain-node" style="border-color:var(--success);color:var(--success)">#18 · SHA-256</span><span class="atb-v2-chain-arrow">→</span><span class="atb-v2-chain-node">#19</span><span style="margin-left:auto;color:var(--success);font-weight:800">18/18 REPLAYS VERIFIED</span>'; this.schedule(() => this.finish(), 850) },
+      bench5() { if (this.isPaused) return; this.benchPhase = 5; this.setStep(5, 'Evidence chain committed'); const c = document.getElementById('atb-v2-chain'); if (c) c.innerHTML = '<span class="atb-v2-chain-node">#17</span><span class="atb-v2-chain-arrow">→</span><span class="atb-v2-chain-node" style="border-color:var(--success);color:var(--success)">#18 · SHA-256</span><span class="atb-v2-chain-arrow">→</span><span class="atb-v2-chain-node">#19</span><span style="margin-left:auto;color:var(--success);font-weight:800">20/20 REPLAYS VERIFIED</span>'; this.schedule(() => this.finish(), 850) },
       benchResume() { this.running = true;[this.bench2, this.bench3, this.bench4, this.bench5][this.benchPhase - 1]?.call(this) }
     };
 
